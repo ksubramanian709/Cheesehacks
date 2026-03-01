@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pydantic
+google-cloud-vision
+openai
+python-dotenv
+python-multipart
